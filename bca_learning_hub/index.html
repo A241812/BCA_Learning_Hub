@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A public learning hub for BCA students: notes, practice, quizzes and projects.">
+  <title>BCA Learning Hub | Learn • Practise • Grow</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="BCA Learning Hub home">
+      <span class="brand-mark">B</span>
+      <span>BCA <strong>Learning Hub</strong></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#semesters" class="nav-link">Semesters</a>
+      <a href="#subjects" class="nav-link">Subjects</a>
+      <a href="#practice" class="nav-link">Practice</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#about" class="nav-link">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">A community learning space for BCA students</span>
+        <h1>Learn concepts.<br><span>Practise with purpose.</span></h1>
+        <p>One organised place for study notes, practical exercises, quizzes and beginner-friendly projects. Open to everyone.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#subjects">Explore subjects <span>→</span></a>
+          <a class="btn secondary" href="#semesters">Browse semesters</a>
+        </div>
+        <div class="hero-note"><span class="live-dot"></span> Public learning resources • Content will grow over time</div>
+      </div>
+      <div class="hero-art" aria-label="Learning dashboard illustration">
+        <div class="art-window">
+          <div class="window-head"><i></i><i></i><i></i><span>your-learning-space</span></div>
+          <div class="art-inner">
+            <div class="art-sidebar"><b></b><b></b><b></b><b></b></div>
+            <div class="art-main">
+              <div class="art-title"></div><div class="art-subtitle"></div>
+              <div class="art-cards"><div></div><div></div><div></div></div>
+              <div class="art-code"><span></span><span></span><span></span><span></span><span></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="float-tag tag-one">✦ Notes</div>
+        <div class="float-tag tag-two">⌘ Practice</div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Portal features">
+      <div><strong>6</strong><span>Semester spaces</span></div>
+      <div><strong>∞</strong><span>Room to grow</span></div>
+      <div><strong>100%</strong><span>Public access</span></div>
+      <div><strong>Free</strong><span>To get started</span></div>
+    </section>
+
+    <section class="section" id="semesters">
+      <div class="section-heading">
+        <div><span class="eyebrow">Your course, organised</span><h2>Explore by semester</h2><p>Semester-wise subjects will be added as the content is prepared.</p></div>
+        <span class="section-icon">▦</span>
+      </div>
+      <div class="semester-grid" id="semesterGrid"></div>
+    </section>
+
+    <section class="section soft-section" id="subjects">
+      <div class="section-heading">
+        <div><span class="eyebrow">Start learning</span><h2>Explore subjects</h2><p>Initial subject areas based on the learning material being prepared.</p></div>
+      </div>
+      <div class="search-row">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search subjects, notes or topics..." aria-label="Search learning resources"></label>
+        <span class="result-count" id="resultCount">5 subject areas</span>
+      </div>
+      <div class="subject-grid" id="subjectGrid"></div>
+      <p class="empty-state hidden" id="emptyState">No matching resources found. Try another keyword.</p>
+    </section>
+
+    <section class="section" id="practice">
+      <div class="section-heading">
+        <div><span class="eyebrow">Learn by doing</span><h2>Practice zone</h2><p>Exercises and quizzes will be organised topic-wise. Try this small sample quiz.</p></div>
+        <span class="section-icon">✎</span>
+      </div>
+      <div class="practice-layout">
+        <div class="practice-card">
+          <span class="pill">Sample quiz · Web basics</span>
+          <h3>Which language is used to structure the content of a webpage?</h3>
+          <div class="quiz-options" id="quizOptions">
+            <button data-answer="0">CSS</button>
+            <button data-answer="1">HTML</button>
+            <button data-answer="2">JavaScript</button>
+            <button data-answer="3">SQL</button>
+          </div>
+          <p class="quiz-feedback" id="quizFeedback" aria-live="polite">Choose an answer to check yourself.</p>
+          <button class="text-button" id="resetQuiz">Try again ↻</button>
+        </div>
+        <div class="practice-aside">
+          <div class="aside-icon">✦</div><h3>Practice, don't just read.</h3>
+          <p>Each subject can include short exercises, coding tasks, MCQs, explanations and suggested next steps.</p>
+          <a href="#projects">Explore project ideas →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section project-section" id="projects">
+      <div class="section-heading">
+        <div><span class="eyebrow">Build your skills</span><h2>Projects & practical work</h2><p>Small projects help turn concepts into working skills.</p></div>
+      </div>
+      <div class="project-grid">
+        <article class="project-card"><span class="project-number">01</span><h3>Beginner web pages</h3><p>Build profile pages, forms, tables and responsive layouts.</p><span class="pill">HTML · CSS</span></article>
+        <article class="project-card"><span class="project-number">02</span><h3>Interactive applications</h3><p>Create calculators, to-do lists and browser-based utilities.</p><span class="pill">JavaScript</span></article>
+        <article class="project-card"><span class="project-number">03</span><h3>Database practice</h3><p>Practise tables, queries, joins and data modelling.</p><span class="pill">DBMS · SQL</span></article>
+      </div>
+    </section>
+
+    <section class="cta-section" id="about">
+      <div><span class="eyebrow">Built for shared learning</span><h2>Learn together. Grow together.</h2><p>This is a growing public resource. More subjects, notes and exercises will be added gradually.</p></div>
+      <a class="btn light" href="https://github.com/" target="_blank" rel="noopener">Explore GitHub <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">B</span><span>BCA <strong>Learning Hub</strong></span></a>
+    <p>Made for learners. Shared with everyone.</p>
+    <span>© <span id="year"></span> BCA Learning Hub</span>
+  </footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
